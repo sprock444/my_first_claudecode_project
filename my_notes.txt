@@ -9,8 +9,8 @@ Today I learned:
 
 Next I want to learn:
 - How to edit files ✅
-- How to search through code
-- Git basics
+- How to search through code ✅
+- Git basics ✅
 
 Michigan is the Best!
 
