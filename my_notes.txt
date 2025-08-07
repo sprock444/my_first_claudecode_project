@@ -1,0 +1,17 @@
+My First Notes with Claude Code
+================================
+
+Today I learned:
+- What bash commands are
+- How Claude Code can create files for me
+- That the Write command is a special Claude Code tool
+- How the Edit tool works to change specific parts of files
+
+Next I want to learn:
+- How to edit files ✅
+- How to search through code
+- Git basics
+
+Michigan is the Best!
+
+This is exciting! 🚀
